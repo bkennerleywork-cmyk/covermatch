@@ -371,6 +371,9 @@ def build_cover(pages):
 
 
 if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 1:
+        AUTHOR = sys.argv[1]
     ip, pages = build_interior()
     cp, spine, w, h = build_cover(pages)
     print(f"interior: {ip}  pages={pages}")

@@ -589,9 +589,42 @@ def thanks(c):
 
 
 # ------------------------------------------------------------------ build --
-def build():
-    path = os.path.join(OUT, "25-days-of-elf-magic.pdf")
-    c = canvas.Canvas(path, pagesize=(W, H), pageCompression=1, initialFontName=BODY)
+class FitCanvas(canvas.Canvas):
+    """Draws the US Letter layout centred on another paper size (e.g. A4).
+    Pages listed in `bgs` get their background colour extended to the paper edge."""
+
+    def __init__(self, path, paper, bgs, **kw):
+        super().__init__(path, pagesize=paper, **kw)
+        self._paper, self._bgs, self._pg = paper, bgs, 1
+        self._k = min(paper[0] / W, paper[1] / H)
+        self._begin()
+
+    def _begin(self):
+        pw, ph = self._paper
+        if self._pg in self._bgs:
+            self.setFillColor(self._bgs[self._pg])
+            self.rect(0, 0, pw, ph, stroke=0, fill=1)
+        self.translate((pw - W * self._k) / 2, (ph - H * self._k) / 2)
+        self.scale(self._k, self._k)
+
+    def showPage(self):
+        super().showPage()
+        self._pg += 1
+        self._begin()
+
+    def save(self):
+        self._code = []  # drop the transform queued for a page that will never be drawn
+        super().save()
+
+
+def build(paper="letter"):
+    suffix = "US-Letter" if paper == "letter" else "A4"
+    path = os.path.join(OUT, f"25-days-of-elf-magic-{suffix}.pdf")
+    if paper == "letter":
+        c = canvas.Canvas(path, pagesize=(W, H), pageCompression=1, initialFontName=BODY)
+    else:
+        from reportlab.lib.pagesizes import A4
+        c = FitCanvas(path, A4, {1: RED, 35: GREEN}, pageCompression=1, initialFontName=BODY)
     c.setTitle(f"{TITLE}: {SUB}")
     c.setAuthor(BRAND)
     cover(c); c.showPage()                       # 1
@@ -636,4 +669,8 @@ def build():
 
 
 if __name__ == "__main__":
-    print(build())
+    import sys
+    if len(sys.argv) > 1:
+        BRAND = sys.argv[1]
+    for paper in ("letter", "a4"):
+        print(build(paper))

@@ -1,7 +1,7 @@
 # 25 Days of Elf Magic: sales kit
 
 ## What you're selling
-`output/25-days-of-elf-magic.pdf`: a 36-page instant-download printable (US Letter, 0.4 MB, fonts embedded).
+Two PDFs, both 36 pages: `25-days-of-elf-magic-US-Letter.pdf` and `25-days-of-elf-magic-A4.pdf`. Attach **both** to the listing.
 Upload images in this order: `listing-images/00-cover.png`, then `01`–`04` (Etsy's recommended 4:3 shape, 2700 × 2025 px).
 
 **Where to sell:** Etsy (best for seasonal printables), Gumroad, Payhip or Shopify Digital Downloads.
@@ -32,10 +32,11 @@ Christmas Elf Ideas Printable, 25 Days of Elf Magic, Elf Arrival Letter, Goodbye
 > ✔ Nice List Certificate
 > ✔ Countdown calendar tracker
 > ✔ One-trip shopping list (mostly things you already own)
+> ✔ Both **US Letter** and **A4** sizes included
 >
 > **HOW IT WORKS**
 > 1. Purchase, then download the PDF instantly
-> 2. Print at home on US Letter paper (A4 works with "fit to page")
+> 2. Print at home. Choose the US Letter or A4 file to match your paper
 > 3. Pick tonight's page, set up in minutes, and enjoy the morning reactions
 >
 > 📌 This is a DIGITAL file. Nothing will be shipped.
@@ -43,7 +44,7 @@ Christmas Elf Ideas Printable, 25 Days of Elf Magic, Elf Arrival Letter, Goodbye
 > 📌 This product is not affiliated with or endorsed by any elf-related brand.
 
 ## 13 Etsy tags (20 chars max each)
-christmas elf ideas · elf printable · elf arrival letter · elf goodbye letter · elf notes · elf props · nice list certificate · christmas printable · elf calendar · december activities · kids christmas · elf mischief · holiday traditions
+christmas elf ideas · elf printable · elf arrival letter · elf goodbye letter · elf notes · elf props · nice list printable · christmas printable · elf calendar · december activities · kids christmas · elf mischief · holiday traditions
 
 ## Honest expectations
 The post's "$2,100 in 30 days" assumes 10 sales a day from day one. New Etsy shops usually start much slower.
