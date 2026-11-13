@@ -583,7 +583,8 @@ def thanks(c):
     para(c, ["Thank you for bringing a little elf magic home with this guide. We hope it saves your evenings "
              "and makes some very happy mornings.",
              "If your family enjoyed it, a quick review helps our small shop more than you know.",
-             f"For personal use only. Please don't resell or share the file. © 2026 {BRAND}."],
+             f"<b>Your license:</b> this printable is for your own family to enjoy and print as often as you like. "
+             f"Please don't share, upload or resell the file. Thank you for supporting a small shop! © 2026 {BRAND}."],
          1.5 * inch, 1.4 * inch, W - 3.0 * inch, 2.8 * inch, st)
     footer(c, 36)
 
