@@ -325,8 +325,8 @@ onBeforeUnmount(() => {
       <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
         <span class="flex items-center gap-2 text-lg font-bold tracking-tight">
           <svg viewBox="0 0 32 32" class="size-7" aria-hidden="true">
-            <rect width="32" height="32" rx="7" fill="#0b3a2d" />
-            <path d="M16 6.5 24.5 10v6.200c0 4.900-3.400 8-8.500 9.500-5.100-1.500-8.500-4.600-8.500-9.500V10z" fill="none" stroke="#f2b632" stroke-width="2.400" stroke-linejoin="round" />
+            <rect width="32" height="32" rx="7" fill="#2a1a4f" />
+            <path d="M16 6.5 24.5 10v6.200c0 4.900-3.400 8-8.500 9.500-5.100-1.500-8.500-4.600-8.500-9.500V10z" fill="none" stroke="#34d399" stroke-width="2.400" stroke-linejoin="round" />
             <path d="m12 16 3 3 5.200-5.800" fill="none" stroke="#fbfaf6" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           CoverMatch
@@ -349,7 +349,7 @@ onBeforeUnmount(() => {
           <Transition name="step" mode="out-in" @enter="onStepEntered">
             <!-- Success -->
             <section v-if="isSent" key="sent" data-testid="success">
-              <CircleCheck class="size-10 text-pine-700" aria-hidden="true" />
+              <CircleCheck class="size-10 text-plum-700" aria-hidden="true" />
               <h1 tabindex="-1" class="mt-3 text-3xl font-bold tracking-tight focus:outline-none sm:text-4xl">
                 Thanks, {{ sentPayload?.contact.firstName }}. Your quote is saved.
               </h1>
@@ -494,7 +494,7 @@ onBeforeUnmount(() => {
                 </p>
               </fieldset>
 
-              <p v-if="breakdown?.needsUnderwriterReview" class="mt-4 flex items-start gap-2 rounded-lg bg-marigold-soft p-3.5 text-sm" data-testid="review-notice">
+              <p v-if="breakdown?.needsUnderwriterReview" class="mt-4 flex items-start gap-2 rounded-lg border border-mint-line bg-mint-soft p-3.5 text-sm text-mint-deep" data-testid="review-notice">
                 <Info class="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                 An underwriter would need to review this answer, so your final price could change.
               </p>
@@ -602,7 +602,7 @@ onBeforeUnmount(() => {
               <p class="mt-3 text-lg text-ink-soft">
                 We will save this price and arrange a call to talk it through. There is no obligation to buy.
               </p>
-              <p class="mt-4 flex items-start gap-2 rounded-lg bg-marigold-soft p-3.5 text-sm" data-testid="demo-notice">
+              <p class="mt-4 flex items-start gap-2 rounded-lg border border-mint-line bg-mint-soft p-3.5 text-sm text-mint-deep" data-testid="demo-notice">
                 <Info class="mt-0.5 size-4 shrink-0" aria-hidden="true" />
                 This is a demo, so please use made-up details. Nothing you enter leaves this page.
               </p>
@@ -684,7 +684,7 @@ onBeforeUnmount(() => {
                       v-model="lead.fields.consent"
                       type="checkbox"
                       name="consent"
-                      class="mt-0.5 size-6 shrink-0 cursor-pointer accent-pine-800"
+                      class="mt-0.5 size-6 shrink-0 cursor-pointer accent-plum-800"
                       :aria-invalid="lead.errors.value.consent ? 'true' : undefined"
                       :aria-describedby="lead.errors.value.consent ? 'consent-error' : undefined"
                       @change="lead.touch('consent')"
@@ -704,7 +704,7 @@ onBeforeUnmount(() => {
                     v-model="lead.fields.marketing"
                     type="checkbox"
                     name="marketing"
-                    class="mt-0.5 size-6 shrink-0 cursor-pointer accent-pine-800"
+                    class="mt-0.5 size-6 shrink-0 cursor-pointer accent-plum-800"
                   />
                   <span>Send me occasional tips and offers by email. <span class="text-ink-soft">(optional)</span></span>
                 </label>

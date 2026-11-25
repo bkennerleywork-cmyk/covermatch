@@ -61,24 +61,24 @@ onBeforeUnmount(() => clearTimeout(announceTimer))
 <template>
   <aside
     aria-label="Your price"
-    class="fixed inset-x-0 bottom-0 z-20 max-h-[85dvh] overflow-y-auto rounded-t-2xl bg-pine-900 text-surface shadow-bar lg:sticky lg:top-6 lg:bottom-auto lg:max-h-none lg:rounded-2xl lg:shadow-panel"
+    class="fixed inset-x-0 bottom-0 z-20 max-h-[85dvh] overflow-y-auto rounded-t-2xl bg-plum-900 text-surface shadow-bar lg:sticky lg:top-6 lg:bottom-auto lg:max-h-none lg:rounded-2xl lg:shadow-panel"
   >
     <p class="sr-only" aria-live="polite">{{ announcement }}</p>
 
     <div class="px-5 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 lg:p-6">
       <div class="relative flex items-center justify-between gap-4">
         <span class="min-w-0">
-          <span class="block text-sm font-medium text-pine-100">Your estimated price</span>
+          <span class="block text-sm font-medium text-plum-100">Your estimated price</span>
           <span v-if="price !== null" class="tabular block">
             <span class="text-3xl font-bold tracking-tight lg:text-[2.75rem] lg:leading-tight" data-testid="price">{{ formatPence(price) }}</span>
-            <span class="ml-1.5 text-pine-100">{{ period }}</span>
+            <span class="ml-1.5 text-plum-100">{{ period }}</span>
           </span>
           <span v-else class="mt-0.5 block font-semibold lg:mt-2 lg:text-lg">Enter your age to see a price</span>
         </span>
         <!-- Stretches over the whole row on small screens, and is removed from the tab order on large ones. -->
         <button
           type="button"
-          class="absolute inset-0 flex items-center justify-end rounded focus-visible:outline-marigold lg:hidden"
+          class="absolute inset-0 flex items-center justify-end rounded focus-visible:outline-mint lg:hidden"
           :aria-expanded="expanded"
           @click="expanded = !expanded"
         >
@@ -93,15 +93,15 @@ onBeforeUnmount(() => clearTimeout(announceTimer))
 
       <div :class="expanded ? 'block' : 'hidden lg:block'">
         <div
-          class="mt-4 grid grid-cols-2 gap-1 rounded-lg bg-pine-800 p-1"
+          class="mt-4 grid grid-cols-2 gap-1 rounded-lg bg-plum-800 p-1"
           role="radiogroup"
           aria-label="How often you pay"
         >
           <label
             v-for="option in billingOptions"
             :key="option.value"
-            class="flex min-h-10 cursor-pointer items-center justify-center rounded-md text-sm font-semibold transition-colors duration-150 has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-marigold"
-            :class="billing === option.value ? 'bg-surface text-ink' : 'text-surface hover:bg-pine-700'"
+            class="flex min-h-10 cursor-pointer items-center justify-center rounded-md text-sm font-semibold transition-colors duration-150 has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-mint"
+            :class="billing === option.value ? 'bg-surface text-ink' : 'text-surface hover:bg-plum-700'"
           >
             <input
               class="sr-only"
@@ -115,31 +115,31 @@ onBeforeUnmount(() => clearTimeout(announceTimer))
           </label>
         </div>
 
-        <p v-if="breakdown && billing === 'annual'" class="tabular mt-2 text-sm text-marigold-soft">
+        <p v-if="breakdown && billing === 'annual'" class="tabular mt-2 text-sm text-mint-soft">
           You save {{ formatPence(breakdown.annualSavingPence) }} a year by paying annually.
         </p>
-        <p v-else-if="breakdown" class="tabular mt-2 text-sm text-pine-100">
+        <p v-else-if="breakdown" class="tabular mt-2 text-sm text-plum-100">
           Pay annually and save {{ formatPence(breakdown.annualSavingPence) }} a year.
         </p>
 
-        <dl class="mt-5 space-y-2 border-t border-pine-700 pt-4 text-sm">
+        <dl class="mt-5 space-y-2 border-t border-plum-700 pt-4 text-sm">
           <div class="flex justify-between gap-4">
-            <dt class="text-pine-100">Payout</dt>
+            <dt class="text-plum-100">Payout</dt>
             <dd class="tabular font-semibold">{{ formatPounds(payout) }}</dd>
           </div>
           <div class="flex justify-between gap-4">
-            <dt class="text-pine-100">Length of cover</dt>
+            <dt class="text-plum-100">Length of cover</dt>
             <dd class="tabular font-semibold">{{ termYears }} years</dd>
           </div>
           <div v-if="criticalIllnessAmount" class="flex justify-between gap-4">
-            <dt class="text-pine-100">Critical illness payout</dt>
+            <dt class="text-plum-100">Critical illness payout</dt>
             <dd class="tabular font-semibold">{{ formatPounds(criticalIllnessAmount) }}</dd>
           </div>
         </dl>
 
-        <dl v-if="lines.length" class="mt-4 space-y-2 border-t border-pine-700 pt-4 text-sm">
+        <dl v-if="lines.length" class="mt-4 space-y-2 border-t border-plum-700 pt-4 text-sm">
           <div v-for="line in lines" :key="line.label" class="flex justify-between gap-4">
-            <dt class="text-pine-100">{{ line.label }}</dt>
+            <dt class="text-plum-100">{{ line.label }}</dt>
             <dd class="tabular font-semibold">{{ formatPence(line.pence) }}<span class="sr-only"> a month</span></dd>
           </div>
           <div class="flex justify-between gap-4 pt-1 font-bold">
@@ -148,7 +148,7 @@ onBeforeUnmount(() => clearTimeout(announceTimer))
           </div>
         </dl>
 
-        <p class="mt-4 text-xs leading-relaxed text-pine-100">
+        <p class="mt-4 text-xs leading-relaxed text-plum-100">
           Illustrative demo price. Not an offer of insurance.
         </p>
       </div>

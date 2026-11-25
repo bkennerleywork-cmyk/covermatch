@@ -36,7 +36,7 @@ const canNavigate = (step: number): boolean => step !== props.current && step <=
       >
         <span
           class="block h-1.5 rounded-full transition-colors duration-200"
-          :class="index + 1 <= current ? 'bg-pine-800' : 'bg-line'"
+          :class="index + 1 <= current ? 'bg-plum-800' : 'bg-line'"
           aria-hidden="true"
         ></span>
         <component
@@ -51,7 +51,7 @@ const canNavigate = (step: number): boolean => step !== props.current && step <=
           ]"
           @click="canNavigate(index + 1) && emit('navigate', index + 1)"
         >
-          <Check v-if="isComplete(index + 1)" class="size-4 text-pine-700" aria-hidden="true" />
+          <Check v-if="isComplete(index + 1)" class="size-4 text-plum-700" aria-hidden="true" />
           {{ label }}
           <span v-if="isComplete(index + 1)" class="sr-only">(completed)</span>
         </component>

@@ -30,12 +30,12 @@ const emit = defineEmits<{ 'update:modelValue': [value: boolean] }>()
 
 <template>
   <label
-    class="group relative flex items-start gap-3.5 rounded-xl border-[1.5px] p-4 transition-colors duration-150 has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-pine-600"
+    class="group relative flex items-start gap-3.5 rounded-xl border-[1.5px] p-4 transition-colors duration-150 has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-plum-600"
     :class="[
       disabled
         ? 'cursor-not-allowed border-line bg-transparent'
         : modelValue
-          ? 'cursor-pointer border-pine-800 bg-pine-50'
+          ? 'cursor-pointer border-plum-800 bg-plum-50'
           : 'cursor-pointer border-line-strong bg-surface hover:border-ink',
     ]"
   >
@@ -51,7 +51,7 @@ const emit = defineEmits<{ 'update:modelValue': [value: boolean] }>()
       class="mt-0.5 flex size-6 shrink-0 items-center justify-center border-[1.5px] transition-colors duration-150"
       :class="[
         type === 'radio' ? 'rounded-full' : 'rounded-md',
-        modelValue ? 'border-pine-800 bg-pine-800 text-surface' : 'border-line-strong bg-surface',
+        modelValue ? 'border-plum-800 bg-plum-800 text-surface' : 'border-line-strong bg-surface',
       ]"
       aria-hidden="true"
     >
@@ -60,7 +60,7 @@ const emit = defineEmits<{ 'update:modelValue': [value: boolean] }>()
     <span class="min-w-0 flex-1" :class="{ 'opacity-70': disabled }">
       <span class="flex items-start justify-between gap-3">
         <span class="font-semibold">{{ title }}</span>
-        <component :is="icon" v-if="icon" class="size-5 shrink-0 text-pine-700" aria-hidden="true" />
+        <component :is="icon" v-if="icon" class="size-5 shrink-0 text-plum-700" aria-hidden="true" />
         <span v-if="$slots.aside" class="tabular shrink-0 text-right text-sm font-semibold">
           <slot name="aside" />
         </span>

@@ -24,8 +24,8 @@ describe('Button', () => {
   })
 
   it.each([
-    ['primary', 'bg-pine-800'],
-    ['secondary', 'bg-marigold'],
+    ['primary', 'bg-plum-800'],
+    ['secondary', 'bg-mint'],
     ['outline', 'border-line-strong'],
   ] as const)('renders distinct styling for %s', (variant, expected) => {
     expect(mount(Button, { props: { variant } }).classes()).toContain(expected)

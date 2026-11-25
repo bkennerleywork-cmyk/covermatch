@@ -14,11 +14,11 @@
   }
 
   ::selection {
-    @apply bg-marigold-soft text-ink;
+    @apply bg-mint-soft text-ink;
   }
 
   :focus-visible {
-    outline: 3px solid theme('colors.pine.600');
+    outline: 3px solid theme('colors.plum.600');
     outline-offset: 2px;
   }
 
@@ -39,7 +39,7 @@
 
 @layer components {
   .link {
-    @apply font-semibold text-pine-700 underline decoration-pine-600/40 underline-offset-[3px] transition-colors hover:decoration-pine-700;
+    @apply font-semibold text-plum-700 underline decoration-plum-600/40 underline-offset-[3px] transition-colors hover:decoration-plum-700;
   }
 
   .tabular {
@@ -57,7 +57,7 @@
     border-radius: 9999px;
     background: linear-gradient(
       to right,
-      theme('colors.pine.800') var(--fill),
+      theme('colors.plum.800') var(--fill),
       theme('colors.line.DEFAULT') var(--fill)
     );
   }
@@ -71,18 +71,18 @@
   .range::-moz-range-progress {
     height: 0.5rem;
     border-radius: 9999px;
-    background: theme('colors.pine.800');
+    background: theme('colors.plum.800');
   }
 
   .range::-webkit-slider-thumb {
-    @apply appearance-none rounded-full border-[3px] border-pine-800 bg-marigold shadow-md transition-transform;
+    @apply appearance-none rounded-full border-[3px] border-plum-800 bg-mint shadow-md transition-transform;
     width: 1.75rem;
     height: 1.75rem;
     margin-top: -0.625rem;
   }
 
   .range::-moz-range-thumb {
-    @apply rounded-full border-[3px] border-pine-800 bg-marigold shadow-md;
+    @apply rounded-full border-[3px] border-plum-800 bg-mint shadow-md;
     width: 1.375rem;
     height: 1.375rem;
   }
@@ -96,12 +96,12 @@
   }
 
   .range:focus-visible::-webkit-slider-thumb {
-    outline: 3px solid theme('colors.pine.600');
+    outline: 3px solid theme('colors.plum.600');
     outline-offset: 2px;
   }
 
   .range:focus-visible::-moz-range-thumb {
-    outline: 3px solid theme('colors.pine.600');
+    outline: 3px solid theme('colors.plum.600');
     outline-offset: 2px;
   }
 }

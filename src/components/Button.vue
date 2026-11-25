@@ -25,8 +25,8 @@ const props = withDefaults(
 )
 
 const variantClasses: Record<ButtonVariant, string> = {
-  primary: 'bg-pine-800 text-surface hover:bg-pine-900 active:bg-pine-900',
-  secondary: 'bg-marigold text-ink hover:bg-marigold-soft active:bg-marigold-soft',
+  primary: 'bg-plum-800 text-surface hover:bg-plum-900 active:bg-plum-900',
+  secondary: 'bg-mint text-ink hover:bg-mint-soft active:bg-mint-soft',
   outline: 'border-[1.5px] border-line-strong bg-transparent text-ink hover:border-ink hover:bg-surface',
 }
 

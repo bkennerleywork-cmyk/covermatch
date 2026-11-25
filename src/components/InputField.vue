@@ -71,11 +71,11 @@ defineExpose({ focus: () => input.value?.focus() })
         :maxlength="maxlength"
         :aria-invalid="error ? 'true' : undefined"
         :aria-describedby="describedBy"
-        class="block min-h-12 w-full rounded-lg border-[1.5px] bg-surface px-3.5 py-2.5 text-base text-ink caret-pine-700 transition-colors duration-150 focus:outline-none focus-visible:outline-[3px] focus-visible:outline-offset-1"
+        class="block min-h-12 w-full rounded-lg border-[1.5px] bg-surface px-3.5 py-2.5 text-base text-ink caret-plum-700 transition-colors duration-150 focus:outline-none focus-visible:outline-[3px] focus-visible:outline-offset-1"
         :class="[
           error
             ? 'border-danger focus-visible:outline-danger'
-            : 'border-line-strong hover:border-ink focus-visible:outline-pine-600',
+            : 'border-line-strong hover:border-ink focus-visible:outline-plum-600',
           suffix ? 'pr-16' : '',
         ]"
         @input="emit('update:modelValue', ($event.target as HTMLInputElement).value)"

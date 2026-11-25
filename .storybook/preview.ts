@@ -7,7 +7,7 @@ const preview: Preview = {
     backgrounds: {
       options: {
         paper: { name: 'Paper', value: '#f4f3ec' },
-        pine: { name: 'Pine', value: '#0b3a2d' },
+        plum: { name: 'Plum', value: '#2a1a4f' },
       },
     },
     controls: { expanded: true },
